@@ -1,0 +1,67 @@
+{
+ "V-3b0e1fa0912da3c2-31-2026-12-27": {
+  "hook": "\"What if you just lost a $3,000 client because you missed one email?\"",
+  "hook_type": "Money found or nearly lost",
+  "style": "Talking head"
+ },
+ "V-6974254964387c34-35-2026-12-26": {
+  "hook": "\"I couldn't afford an assistant. Guess what I did instead...\"",
+  "hook_type": "I hired an assistant",
+  "style": "Talking head"
+ },
+ "V-3abbdeb0992045a1-53-2026-12-26": {
+  "hook": "\"There is a new AI assistant called MyCo, and small business owners are going crazy over this\"",
+  "hook_type": "New assistant intro",
+  "style": "Talking head"
+ },
+ "V-b9db67ca5d587b2e-6-2026-12-27": {
+  "hook": "\"How to get hired by a billionaire\" (6s cut)",
+  "hook_type": "I hired an assistant",
+  "style": "Hook cutdown"
+ },
+ "V-12220c0ce8a84c4c-6-2026-12-26": {
+  "hook": "6s cut: blonde selfie, new end card",
+  "hook_type": "Audience call-out",
+  "style": "Hook cutdown"
+ },
+ "V-99b0d8c8888aa5d9-6-2026-12-26": {
+  "hook": "6s cut: \"Having everything organized is the key to a...\"",
+  "hook_type": "Customer testimonial",
+  "style": "Hook cutdown"
+ },
+ "V-c131d3caeb9729d0-6-2026-12-26": {
+  "hook": "6s cut: \"I get hundreds of inquiries per week\", new end card",
+  "hook_type": "Pain confession",
+  "style": "Hook cutdown"
+ },
+ "V-31280070e8e8c4d0-32-2026-12-27": {
+  "hook": "French version of \"AI just found $600 my client never paid\"",
+  "hook_type": "Money found or nearly lost",
+  "style": "Talking head"
+ },
+ "V-7f3fdffc132b5314-50-2026-12-27": {
+  "hook": "\"Online store as a side hustle? You need this\"",
+  "hook_type": "Audience call-out",
+  "style": "Split screen"
+ },
+ "V-0107362c1c9e5642-52-2026-12-27": {
+  "hook": "Overhead shot of a jewelry maker at work, small caption only partly readable",
+  "hook_type": "Story or day in the life",
+  "style": "Skit / day in the life"
+ },
+ "V-e8e4d6aad6a1a60d-52-2026-12-27": {
+  "hook": "Overhead shot of a jewelry maker at work (MyCo page version)",
+  "hook_type": "Story or day in the life",
+  "style": "Skit / day in the life"
+ },
+ "V-aa352b0959756564-54-2026-12-27": {
+  "hook": "\"Two emails almost cost me 3 customers\"",
+  "hook_type": "Money found or nearly lost",
+  "style": "Split screen"
+ },
+ "V-1f0f0745b60c8d27-53-2026-12-26": {
+  "hook": "\"I think there's a new AI assistant that's going to completely change...\" (bearded host)",
+  "hook_type": "New assistant intro",
+  "style": "Split screen"
+ }
+}
